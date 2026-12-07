@@ -1,0 +1,16 @@
+# MySQL Workbench & Database Logs
+*.log
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment & Local Credentials
+.env
+*.cnf
+my.cnf
+
+# IDE & Editor Files
+.vscode/
+.idea/
