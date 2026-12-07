@@ -210,25 +210,6 @@ Contains reporting queries, joins, aggregate functions, views, procedures, and t
 - Department-wise Employee Count
 - Average Salary by Department
 
----
-
-## Screenshots
-
-### Dashboard / Tables
-
-
-
-```markdown
-![Tables Screenshot](screenshots/tables.png)
-```
-
-### Query Outputs
-
-```markdown
-![Query Output](screenshots/query_output.png)
-```
-
----
 
 ## How To Run
 
